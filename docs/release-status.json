@@ -1,0 +1,21 @@
+{
+  "baseline": "1.1.1",
+  "latest": "1.1.2",
+  "download": "https://github.com/WebNovelStudio/WebNovelStudio-Test/releases/download/v1.1.1/WebNovelStudio.1.1.1.zip",
+  "sha256": "8d38052627b280e1581e7dab48b11115c67b3cbb300cf066d733ceffcbc1867e",
+  "bytes": 621585444,
+  "releases": [
+    {
+      "version": "1.1.2",
+      "changes": [
+        "뷰어 웹 MOD와 별도 TXT 다운로드 창을 시험합니다."
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "changes": [
+        "테스트 전용 업데이트 주소를 사용하는 전체 설치판입니다."
+      ]
+    }
+  ]
+}
